@@ -1,17 +1,16 @@
+cabal-version:       2.2
 name:                haskell-media-embed
 version:             0.1.0.4
 synopsis:            Initial project template from stack
 description:         Please see README.md
 homepage:            https://github.com/adarqui/haskell-media-embed#readme
-license:             BSD3
+license:             BSD-3-Clause
 license-file:        LICENSE
 author:              Andrew Darqui
 maintainer:          andrew.darqui@gmail.com
 copyright:           2016 Andrew Darqui
 category:            Development
 build-type:          Simple
--- extra-source-files:
-cabal-version:       >=1.10
 
 library
   hs-source-dirs:      src
@@ -20,7 +19,7 @@ library
                      , Web.Media.Embed.IFrame
                      , Web.Media.Embed.Instagram
                      , Web.Media.Embed.Youtube
-  build-depends:       base >= 4.7 && < 5
+  build-depends:       base < 5
                      , attoparsec
                      , containers
                      , deepseq
